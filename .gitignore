@@ -1,0 +1,16 @@
+# Gradle
+/build/
+.gradle/
+
+# Kotlin compiler state
+.kotlin/
+
+# Nix / direnv
+result
+result-*
+.direnv/
+
+# IntelliJ
+.idea/
+.idea-env/
+*.iml
